@@ -1,3 +1,3 @@
 module github.com/M-S-Software-Engineering-AG/corefile-gen
 
-go 1.27.4
+go 1.27.5
